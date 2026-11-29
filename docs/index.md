@@ -4,7 +4,7 @@ layout: home
 hero:
   name: Vector Observatory
   text: Data for mosquito research, surveillance and control
-  tagline: "[Organism-agnostic tagline: text to be confirmed]"
+  tagline: "The Vector Observatory is a collaborative network that shares mosquito genomic data, open-source tools, cloud computing and training, and contributes analysis-ready data and actionable evidence to surveillance and vector control."
   actions:
     - theme: brand
       text: Explore the data
@@ -20,7 +20,7 @@ hero:
 cards:
   - icon: 🧬
     title: Data
-    details: "[Organism-agnostic description: text to be confirmed]"
+    details: Access data from whole-genome sequencing of mosquitoes collected from natural populations in countries affected by mosquito-borne diseases.
     link: /data/
     linkText: Data resources
   - icon: 🐍
@@ -65,7 +65,7 @@ Through DataLab, users access data, cloud compute, open-source tools and APIs fr
 <div class="vo-figures">
   <div><strong>30,000+</strong><span>mosquito genomes</span></div>
   <div><strong>1,000+</strong><span>registered users</span></div>
-  <div><strong>[ ]</strong><span>[organism-agnostic figure: to be confirmed]</span></div>
+  <div><strong>67</strong><span>partner studies</span></div>
   <div><strong>Free</strong><span>at the point of use</span></div>
 </div>
 
