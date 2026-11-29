@@ -8,4 +8,4 @@ For Anopheles, the pipelines process whole-genome sequence data into SNP calls, 
 
 ## Aedes
 
-For Aedes, genomic data resources are in preparation, extending the Vector Observatory to additional mosquito-borne disease vectors. Details of the pipelines will be shared here as these data are released.
+For Aedes, genomic data resources are in preparation, extending the Vector Observatory to additional mosquito-borne disease vectors. Details of the pipelines will be shared here as these datasets are released.
