@@ -16,19 +16,19 @@ The *An. funestus* subgroup resource (Af1) contains 3,964 genomes from 16 countr
 
 ### An. stephensi
 
-The *An. stephensi* resource (As1) contains 639 genomes from 10 countries across South Asia, the Middle East and East Africa, in a single release (As1.0) with collections up to 2024 and a colony-derived laboratory cross. As in the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [As1 data user guide](https://malariagen.github.io/vector-data/landing-page.html).
+The *An. stephensi* resource (As1) contains 639 genomes from 10 countries across South Asia, the Middle East and East Africa, in a single release (As1.0) with collections up to 2024 and a colony-derived laboratory cross. As in the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [As1 data user guide](https://malariagen.github.io/vector-data/as1/as1.0.html).
 
 ### An. minimus
 
-The *An. minimus* resource (Amin1) contains 302 genomes from three field studies in Cambodia, in a single release (Amin1.0) with collections from 2010 to 2016. Like the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [Amin1 data user guide](https://malariagen.github.io/vector-data/landing-page.html).
+The *An. minimus* resource (Amin1) contains 302 genomes from three field studies in Cambodia, in a single release (Amin1.0) with collections from 2010 to 2016. Like the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [Amin1 data user guide](https://malariagen.github.io/vector-data/amin1/amin1.0.html).
 
 ### An. dirus
 
-The *An. dirus* complex resource (Adir1) contains 540 genomes from three partner studies in Bangladesh, Cambodia and Thailand, in a single release (Adir1.0) with collections from 2017 to 2020, including *An. baimaii* from Bangladesh. Similarly to the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [Adir1 data user guide](https://malariagen.github.io/vector-data/landing-page.html).
+The *An. dirus* complex resource (Adir1) contains 540 genomes from three partner studies in Bangladesh, Cambodia and Thailand, in a single release (Adir1.0) with collections from 2017 to 2020, including *An. baimaii* from Bangladesh. Similarly to the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [Adir1 data user guide](https://malariagen.github.io/vector-data/adir1/adir1.0.html).
 
 ### An. darlingi
 
-The *An. darlingi* resource (Adar1), a dataset from South America, contains 1,094 genomes from six partner studies in Brazil, Colombia, French Guiana, Guyana, Peru and Venezuela, in a single release (Adar1.0) with collections from 2012 to 2023. In line with the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [Adar1 data user guide](https://malariagen.github.io/vector-data/landing-page.html).
+The *An. darlingi* resource (Adar1), a dataset from South America, contains 1,094 genomes from six partner studies in Brazil, Colombia, French Guiana, Guyana, Peru and Venezuela, in a single release (Adar1.0) with collections from 2012 to 2023. In line with the other datasets, each genome is linked to its collection country, year and species; genetic variation is captured as SNPs only. The release is described in the [Adar1 data user guide](https://malariagen.github.io/vector-data/adar1/adar1.0.html).
 
 ## Aedes
 
