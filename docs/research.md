@@ -1,6 +1,6 @@
 # Publications
 
-<p class="mock-intro">[Intro to publications: content to be defined]</p>
+The Vector Observatory is supporting new research into the biology and control of mosquito disease vectors. Publications are listed below by year.
 
 <div class="pub-tools">
   <input class="pub-search" type="search" placeholder="Search by title or author" aria-label="Search publications">
