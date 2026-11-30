@@ -14,28 +14,28 @@ For Anopheles, `malariagen_data` gives access to sample metadata and single nucl
 
 ### An. gambiae complex
 
-[Links and key information: text to be confirmed]
+For the *An. gambiae* complex, `malariagen_data` also provides haplotype and copy number variant (CNV) data, with genome-wide selection scans, haplotype clustering, inversion karyotypes, phenotype data and the Integrative Genomics Viewer (IGV). Full details are in the [Ag3 API documentation](https://malariagen.github.io/malariagen-data-python/latest/Ag3.html).
 
 ### An. funestus subgroup
 
-[Links and key information: text to be confirmed]
+For the *An. funestus* subgroup, `malariagen_data` also provides haplotype and CNV data, with genome-wide selection scans, haplotype clustering and IGV, and is supported by a new advanced training module. Full details are in the [Af1 API documentation](https://malariagen.github.io/malariagen-data-python/latest/Af1.html).
 
 ### An. stephensi
 
-[Links and key information: text to be confirmed]
+For *An. stephensi*, `malariagen_data` provides the core functions shared across all species groups and described in the Anopheles section above, with new data releases in preparation. Full details are in the [As1 API documentation](https://malariagen.github.io/malariagen-data-python/latest/As1.html).
 
 ### An. minimus
 
-[Links and key information: text to be confirmed]
+For *An. minimus*, `malariagen_data` provides the core functions shared across all species groups and described in the Anopheles section above, together with IGV. Full details are in the [Amin1 API documentation](https://malariagen.github.io/malariagen-data-python/latest/Amin1.html).
 
 ### An. dirus
 
-[Links and key information: text to be confirmed]
+For the *An. dirus* complex, `malariagen_data` provides the core functions shared across all species groups and described in the Anopheles section above, together with IGV. Full details are in the [Adir1 API documentation](https://malariagen.github.io/malariagen-data-python/latest/Adir1.html).
 
 ### An. darlingi
 
-[Links and key information: text to be confirmed]
+For *An. darlingi*, `malariagen_data` provides the core functions shared across all species groups and described in the Anopheles section above. Full details are in the [Adar1 API documentation](https://malariagen.github.io/malariagen-data-python/latest/Adar1.html).
 
 ## Aedes
 
-[Aedes: text to be confirmed]
+For Aedes, genomic data resources are in preparation, extending the Vector Observatory to additional mosquito-borne disease vectors. Interface details will be shared here as these datasets are released.
