@@ -1,3 +1,7 @@
+---
+pageClass: vo-outline-collapse
+---
+
 # Organism
 
 The Vector Observatory brings together genomic data on mosquito species that transmit major human diseases. It covers six Anopheles species, with Aedes, vectors of further mosquito-borne diseases, in preparation.

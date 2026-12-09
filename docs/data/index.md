@@ -1,3 +1,7 @@
+---
+pageClass: vo-outline-collapse
+---
+
 # Datasets
 
 The Vector Observatory provides standardised, analysis-ready data from whole-genome sequencing of mosquitoes collected from natural populations, integrated across 67 partner studies. Data are made accessible immediately after curation, with a two-year publication embargo that preserves the right of lead investigators to publish first. All data can be accessed and analysed for public health and educational purposes; see the [data user guide](https://malariagen.github.io/vector-data/landing-page.html) for the terms of use.

@@ -1,3 +1,7 @@
+---
+pageClass: vo-outline-collapse
+---
+
 # Interface
 
 The Vector Observatory interface is `malariagen_data`, an open-source Python package to explore, visualise and analyse mosquito genomic data. It is cloud-native, so analyses run from a standard laptop and open cloud resources.

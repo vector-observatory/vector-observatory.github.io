@@ -89,3 +89,11 @@
 
 /* Paragraphs: balanced line breaks and hyphenation for a less uneven right edge. */
 .vp-doc p { text-wrap: pretty; hyphens: auto; -webkit-hyphens: auto; }
+
+/* Organism, Interface and Datasets: the "On this page" menu shows only the top-level
+   sections (Anopheles, Aedes); their sub-items open on hover, or on tap/keyboard focus. */
+.vo-outline-collapse .VPDocAsideOutline .VPDocOutlineItem.root > li > .VPDocOutlineItem.nested { display: none; }
+.vo-outline-collapse .VPDocAsideOutline .VPDocOutlineItem.root > li:hover > .VPDocOutlineItem.nested,
+.vo-outline-collapse .VPDocAsideOutline .VPDocOutlineItem.root > li:focus-within > .VPDocOutlineItem.nested { display: block; }
+/* The sliding marker cannot follow hidden items, so the active item is shown by its colour only. */
+.vo-outline-collapse .VPDocAsideOutline .outline-marker { display: none; }
