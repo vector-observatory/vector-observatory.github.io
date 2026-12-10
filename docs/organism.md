@@ -37,3 +37,7 @@ For *An. darlingi*, the primary malaria vector in South America, the Vector Obse
 ## Aedes
 
 For Aedes, genomic data resources are in preparation, extending the Vector Observatory to additional mosquito-borne disease vectors. Species details will be shared here as these datasets are released.
+
+## Plasmodium
+
+For Plasmodium, the malaria parasites transmitted by Anopheles mosquitoes, species details will be shared here once confirmed.

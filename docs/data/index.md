@@ -37,3 +37,7 @@ The *An. darlingi* resource (Adar1), a dataset from South America, contains 1,09
 ## Aedes
 
 For Aedes, genomic data resources are in preparation, extending the Vector Observatory to additional mosquito-borne disease vectors. Details will be shared here as these datasets are released.
+
+## Plasmodium
+
+For Plasmodium, the malaria parasites transmitted by Anopheles mosquitoes, dataset details will be shared here once confirmed.

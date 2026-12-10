@@ -73,3 +73,7 @@ adar1 = malariagen_data.Adar1()
 ## Aedes
 
 For Aedes, genomic data resources are in preparation, extending the Vector Observatory to additional mosquito-borne disease vectors. Interface details will be shared here as these datasets are released.
+
+## Plasmodium
+
+For Plasmodium, the malaria parasites transmitted by Anopheles mosquitoes, interface details will be shared here once confirmed.
